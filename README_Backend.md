@@ -1,0 +1,1 @@
+This document will contain details about PHP server
